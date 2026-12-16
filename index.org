@@ -133,7 +133,7 @@
   [[file:img/frohe_weihnachte.jpeg]]
   
   #+begin_center
-  Fröhliche Weihnachten
+  Frohe Weihnachten und einen guten Rutsch!
   #+end_center
   
   # #+BEGIN_EXPORT html
