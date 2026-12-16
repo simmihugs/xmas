@@ -20,7 +20,7 @@
 
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
-  [[file:img/potatoe.jpg]]
+  [[file:img/potatoe.png]]
 
   #+LATEX: \newpage
 * Papageien in Köln?
