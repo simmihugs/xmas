@@ -217,7 +217,7 @@
   [[file:img/wandern2.jpeg]]
 
 #+BEGIN_lang-de
-  Und als ich dann den restliche Jahresurlaub in Portugal verbracht habe, habe ich jemanden ganz Besonders gefunden 💘
+  Und als ich dann den restlichen Jahresurlaub in Portugal verbracht habe, habe ich jemanden ganz Besonders gefunden 💘
 #+END_lang-de
 #+BEGIN_lang-es
   Y cuando pasé el resto de mis vacaciones en Portugal, encontré a alguien muy especial 💘
