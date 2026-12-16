@@ -6,6 +6,29 @@
 #+HTML_HEAD: <link href="https://fonts.googleapis.com/css?family=Mountains+of+Christmas:700&display=swap" rel="stylesheet">
 #+HTML_HEAD: <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 #+HTML_HEAD: <meta name="viewport" content="width=device-width, initial-scale=1">
+#+MACRO: t @@html:<span class="lang-de">$1</span><span class="lang-es">$2</span>@@@@latex:$1@@
+#+LATEX_HEADER: \usepackage{comment}
+#+LATEX_HEADER: \newenvironment{lang-de}{}{}
+#+LATEX_HEADER: \excludecomment{lang-es}
+
+#+BEGIN_EXPORT html
+<button id="lang-btn" type="button"></button>
+<script>
+  const root = document.documentElement;
+  const btn = document.getElementById('lang-btn');
+  function setLang(l) {
+    root.lang = l;
+    btn.textContent = l === 'de' ? 'Español' : 'Deutsch';
+  }
+  let saved;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  setLang(saved || (navigator.language.startsWith('es') ? 'es' : 'de'));
+  btn.onclick = () => {
+    setLang(root.lang === 'de' ? 'es' : 'de');
+    try { localStorage.setItem('lang', root.lang); } catch (e) {}
+  };
+</script>
+#+END_EXPORT
 
 # #+BEGIN_EXPORT html
 # <div class="download-link">
