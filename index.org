@@ -69,6 +69,11 @@
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/hochzeit.jpeg]]
 
+  ...und dann gleich nochmal
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/babyglueck2.jpeg]]
+
   Nicht zu vergessen war auch eine sagenumwobene Geburtstagsfeier im Sommer, als das Geburtstagskind einfach kurzerhand einen Halbmarathon organisiert hat.
   Bei strahlendem Sonnenschein waren wir alle begeistert dabei
   #+ATTR_LATEX: :width 0.5\textwidth :center t
