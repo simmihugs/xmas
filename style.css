@@ -93,6 +93,11 @@ h1 {
   box-shadow: none;
 }
 
+.lang-es { display: none; }
+:root[lang="es"] .lang-de { display: none; }
+:root[lang="es"] .lang-es { display: revert; }
+#lang-btn { position: fixed; top: 10px; right: 10px; z-index: 10; padding: 6px 12px; cursor: pointer; }
+
 /* @media (max-width: 700px) { */
 /*   .text-container { */
 /*     font-size: 1em; */
