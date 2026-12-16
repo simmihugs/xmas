@@ -9,7 +9,10 @@
   über mich u. euch u. über die letzten paar jahre. 
 
   Weil ich nun nicht die Zeit habe jeden von euch einzeln zu befragen, dachte ich mir verwende ich dieses 
-  Jahr - ganz analog zum aktuellen AI trend - antromorphe Tiere u. Gemüse.
+  Jahr - ganz analog zum aktuellen AI trend - antromorphe Tiere u. Gemüse. Und bitte seht es mir nach dass ich 
+  auch hardcore mäßig auf KI setze u. nicht wie in den Jahren zuvor alle Fotos von hand insziniere und mit
+  Kamera leuten im Studio erstelle. Also wohl gemerkt alle Bilder, aller Text u. ueberhaupt alles ist zu
+  mindestens 110% KI generiert u. nicht menschengemacht (es war ganz schoen schwer der KI meine Rechtschreibfehler anzutrainieren).
   
   #+begin_center
   In diesem Sinne fröhliche Weihnachten und einen guten Rutsch ins neue Jahr, eure Weihnachtskartoffel!
@@ -17,7 +20,7 @@
 
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
-  [[file:img/a.jpg]]
+  [[file:img/potatoe.jpg]]
 
   #+LATEX: \newpage
 * Papageien in Köln?
