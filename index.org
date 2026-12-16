@@ -37,7 +37,7 @@
   [[file:img/koeln.jpeg]]
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
-  [[file:img/abschluss.jpeg]]
+  [[file:img/koeln2.jpeg]]
 
   Zurück in der Heimat stand dann der Uni-Abschluss an nach dem ich es endlich geschafft hatte den Ausgang der Uni zu finden.
   #+ATTR_LATEX: :width 0.5\textwidth :center t
