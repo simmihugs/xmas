@@ -20,49 +20,114 @@
 
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
-  [[file:img/potatoe.png]]
+  [[file:img/potatoe.jpeg]]
 
   #+LATEX: \newpage
-* Papageien in Köln?
 
-  #+begin_center
-  "Klopf! Klopf!"
-  #+end_center
- 
-  #+LATEX: \newpage
-* You got Mail
+* So war mein Jahr
 
+  Das Jahr 2026 begann wie eh u. je gut
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
-  [[file:img/postbote.png]]
+  [[file:img/silvester2026.jpeg]]
+
+  Im Februar war ich dann zu Besuch in Köln. Nachdem wir am Vorabend die intelente Idee hatten zu zweit einen Kasten Bier anzugreifen waren wir am Folgetag immer noch sehr sportlich und sind den Kirchenturm hoch geklettert
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/koeln.jpeg]]
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/abschluss.jpeg]]
+
+  Zurück in der Heimat stand dann der Uni-Abschluss an nach dem ich es endlich geschafft hatte den Ausgang der Uni zu finden.
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/abschluss.jpeg]]
+
+  Aber weil meine Abschlussarbeit so toll war durfte ich dann im Anschluss auf eine Konferenz nach Barcelona fliegen.
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/barcelona.jpeg]]
+
+  Und nach viel bangen und frustrierender Suche konnte ich meinen ersten Traumjob landen.
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/nuerjob.jpeg]]
+
+  Während ich dann fleißig in meiner Probezeit war stand ein spannedes neues Kapitel bei zweien an
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/umzug.jpeg]]
+
+  ...und dann gleich nochmal...
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/babyglueck.jpeg]]
+
+  ...und dann gleich nochmal...
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/hochzeit.jpeg]]
+
+  Nicht zu vergessen war auch eine sagenumwobene Geburtstagsfeier im Sommer, als das Geburtstagskind einfach kurzerhand einen Halbmarathon organisiert hat.
+  Bei strahlendem Sonnenschein waren wir alle begeistert dabei
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/geburtstagslauf.jpeg]]
+
+  Dann kam mein Boss auf mich zu und hat mich gebeten doch Urlaub zu nehmen - weil ich so fleißig bin dass wir keine Arbeit mehr haben!
+  Naja vielleicht war es auch die Sommerflaute ... jedenfalls bin ich dann los gewandert
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/wandern.jpeg]]
+
+  Mit Zug u. per Pedes ging es über Umwege ...
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/drinken.jpeg]]
+
+  ... vorbei an Seen ...
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/urlaub2.jpeg]]
+
+  ... bis an die Küste.
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/urlaub.jpeg]]
+
+  Ende Sommer, Anfang Herbst haben die Kinder dann ganz erwachsen ihre eigene Grillparty gemacht
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/grillen.jpeg]]
+
+  In die Berge hat es mich natürlich auch verschlagen
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/wandern2.jpeg]]
+
+  Und als ich dann den restliche Jahresurlaub in Portugal verbracht habe, habe ich jemanden ganz Besonders gefunden 💘
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/cat.jpeg]]
 
 * Nachwort
-  Am heiligen Abend, ist Beate immer noch nicht aus Ägypten zurück -
-  ein Schiffblockiert mal wieder den Suezkanal. Deine Familie kann
-  dich nicht besuchen, weil eine Schneeflocke das Gleisbett berührt
-  hat und deswegen der Bahnverkehr blockiert ist.
+  Ich glaube zwar, dass das die kürzeste Weihnachtsgeschichte seit Beginn meiner Chroniken ist. Aber ich hoffe ihr könnt anhand 
+  der vielen tollen u. schönen Erlebnisse mitfühlen dass das wahrscheinlich eines
+  der ereignissreichsten Jahre seit immer war.
 
-  Aber du bist trotzdem nicht alleine! Zu Besuch sind der saufende
-  Postbote, der Perlentaucher, der Nettomitarbeiter, der Sockengnom
-  und Pfleger Ede samt Nikolaus. Der dampfende Endenbraten riecht
-  vorzüglich, das Kraut und die Knödel lassen das Wasser im Mund
-  zusammen laufen.
+  Ich habe soviel Angst, Freude, Liebe, Stress, Frustration, u. Glück dieses Jahr erleben dürfen u. wie ihr alle die es als Bild 
+  mithinein geschafft habt (u. natürlich alle anderen auch!!!) habt ja auch ein Wahnsinnsjahr hinter euch! Ich hoffe niemad ist
+  zu sehr enttäuscht dass es dieses Jahr weniger zottige Geschichten u. mehr Fotoalbum geworden ist, aber ich hab meine Kopf gerade
+  in den rosa Wolken u. in der Arbeit muss es ja auch noch alles fertig werden vor den Feiertagen. Hoffentlich waren auch alle
+  unfreiwilligen Teilnehmer glücklich mit ihrer Abbildung! Schreibt mir doch gerne alle ob ihr euch wiedererkannt habt!
 
-  Es ist perfekt, aber wer diese Weihnachtsgeschichten seit Beginn mit
-  verfolgt, der weiß dass alles irgendwann mal mit Goethes Faust und
-  dem Teufel begann. Seitdem hat Mephisto, oder auch Mephi wie er
-  eigentlich genannt werden möchte, eigentlich immer einen Cameo in
-  der Weihnachtsgeschichte gehabt. So auch dieses mal. Zur 12stunde
-  hört man eine angestrengentes Schnauben aus dem Kamin. Asche rieselt
-  herunter und ein Ziegenfuß bahnt sich den Weg nach unten. Mit einer
-  tiefen Stimme, und schwer hustend präsentiert er uns sein Geschenk -
-  das neueste iPhone wie immer mit dem deal Smartphone gegen Seele.
-
+  In diesem Sinne, bitte alle nochmal für das Gruppenfoto zusammen rücken...
+  #+ATTR_LATEX: :width 0.5\textwidth :center t
+  #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
+  [[file:img/frohe_weihnachten.jpeg]]
+  
   #+begin_center
-  So jetzt hoffe ich, dass ihr brav die Plätzchen nachgebacken und den
-  Glühwein nach gekocht habt und dass ihr euch eine schöne,
-  besinnliche Weihnachtszeit macht.
-
   Fröhliche Weihnachten
   #+end_center
   
