@@ -1,21 +1,44 @@
 #+TITLE: 🎄 Weihnachtsgeschichte 2026 🎅🍭
 #+INCLUDE: setup.org
 
-* Vorwort
+* {{{t(Vorwort,Prólogo)}}}
+#+BEGIN_lang-de
   Hallo Liebe Freunde!
   Ich bin dieses Jahr ganz unerwartet u. erfreulich wahnsinnig beschäftigt so kurz vor Weihnachten, 
   sodass ich mir dachte ich versuche die diesjährige Weihnachtsgeschichte etwas persönlicher, direkter 
   und weniger Kraut u. Rüben runter zu schreiben. Ich dachte ich gebe euch mal kein kurzes Feedback
   über mich u. euch u. über die letzten paar jahre. 
+#+END_lang-de
+#+BEGIN_lang-es
+  ¡Hola, queridos amigos!
+  Este año, de forma totalmente inesperada y muy grata, estoy ocupadísimo justo antes de Navidad,
+  así que pensé en escribir el cuento navideño de este año de una manera un poco más personal, más directa
+  y menos enredada. Se me ocurrió darles un pequeño resumen
+  sobre mí, sobre ustedes y sobre los últimos años.
+#+END_lang-es
 
+#+BEGIN_lang-de
   Weil ich nun nicht die Zeit habe jeden von euch einzeln zu befragen, dachte ich mir verwende ich dieses 
   Jahr - ganz analog zum aktuellen AI trend - antromorphe Tiere u. Gemüse. Und bitte seht es mir nach dass ich 
   auch hardcore mäßig auf KI setze u. nicht wie in den Jahren zuvor alle Fotos von hand insziniere und mit
   Kamera leuten im Studio erstelle. Also wohl gemerkt alle Bilder, aller Text u. ueberhaupt alles ist zu
   mindestens 110% KI generiert u. nicht menschengemacht (es war ganz schoen schwer der KI meine Rechtschreibfehler anzutrainieren).
+#+END_lang-de
+#+BEGIN_lang-es
+  Como no tengo tiempo de preguntarles a cada uno por separado, este año, siguiendo la moda actual
+  de la IA, voy a usar animales y verduras con forma humana. Y perdónenme por apostar tan fuerte por la IA
+  en vez de montar todas las fotos a mano y producirlas en un estudio con camarógrafos, como en años anteriores.
+  Que quede claro: todas las imágenes, todo el texto y absolutamente todo está generado al menos en un 110% por IA
+  y no está hecho por humanos (costó bastante enseñarle a la IA mis faltas de ortografía).
+#+END_lang-es
   
   #+begin_center
+#+BEGIN_lang-de
   In diesem Sinne fröhliche Weihnachten und einen guten Rutsch ins neue Jahr, eure Weihnachtskartoffel!
+#+END_lang-de
+#+BEGIN_lang-es
+  Dicho esto, ¡feliz Navidad y próspero Año Nuevo! Con cariño, su Papa Navideña.
+#+END_lang-es
   #+end_center
 
   #+ATTR_LATEX: :width 0.5\textwidth :center t
@@ -24,14 +47,24 @@
 
   #+LATEX: \newpage
 
-* So war mein Jahr
+* {{{t(So war mein Jahr,Así fue mi año)}}}
 
+#+BEGIN_lang-de
   Das Jahr 2026 begann wie eh u. je gut
+#+END_lang-de
+#+BEGIN_lang-es
+  El año 2026 empezó tan bien como siempre.
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/silvester2026.jpeg]]
 
+#+BEGIN_lang-de
   Im Februar war ich dann zu Besuch in Köln. Nachdem wir am Vorabend die intelente Idee hatten zu zweit einen Kasten Bier anzugreifen waren wir am Folgetag immer noch sehr sportlich und sind den Kirchenturm hoch geklettert
+#+END_lang-de
+#+BEGIN_lang-es
+  En febrero fui de visita a Colonia. La noche anterior tuvimos la brillante idea de atacar una caja de cerveza entre dos, y aun así al día siguiente seguíamos muy deportistas y subimos a la torre de la catedral.
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/koeln.jpeg]]
@@ -39,101 +72,204 @@
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/koeln2.jpeg]]
 
+#+BEGIN_lang-de
   Zurück in der Heimat stand dann der Uni-Abschluss an nach dem ich es endlich geschafft hatte den Ausgang der Uni zu finden.
+#+END_lang-de
+#+BEGIN_lang-es
+  De vuelta en casa tocaba terminar la universidad: por fin logré encontrar la salida.
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/abschluss.jpeg]]
 
+#+BEGIN_lang-de
   Aber weil meine Abschlussarbeit so toll war durfte ich dann im Anschluss auf eine Konferenz nach Barcelona fliegen.
+#+END_lang-de
+#+BEGIN_lang-es
+  Y como mi tesis quedó tan genial, después pude viajar a un congreso en Barcelona.
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/barcelona.jpeg]]
 
+#+BEGIN_lang-de
   Und nach viel bangen und frustrierender Suche konnte ich meinen ersten Traumjob landen.
+#+END_lang-de
+#+BEGIN_lang-es
+  Tras mucha angustia y una búsqueda frustrante, conseguí el primer trabajo de mis sueños.
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/nuerjob.jpeg]]
 
+#+BEGIN_lang-de
   Während ich dann fleißig in meiner Probezeit war stand ein spannedes neues Kapitel bei zweien an
+#+END_lang-de
+#+BEGIN_lang-es
+  Mientras yo me esforzaba en mi periodo de prueba, dos personas empezaban un emocionante capítulo nuevo.
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/umzug.jpeg]]
 
+#+BEGIN_lang-de
   ...und dann gleich nochmal...
+#+END_lang-de
+#+BEGIN_lang-es
+  ... y enseguida otro más...
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/babyglueck.jpeg]]
 
+#+BEGIN_lang-de
   ...und dann gleich nochmal...
+#+END_lang-de
+#+BEGIN_lang-es
+  ... y enseguida otro más...
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/hochzeit.jpeg]]
 
+#+BEGIN_lang-de
   ...und dann gleich nochmal
+#+END_lang-de
+#+BEGIN_lang-es
+  ... y enseguida otro más.
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/babyglueck2.jpeg]]
 
+#+BEGIN_lang-de
   Nicht zu vergessen war auch eine sagenumwobene Geburtstagsfeier im Sommer, als das Geburtstagskind einfach kurzerhand einen Halbmarathon organisiert hat.
   Bei strahlendem Sonnenschein waren wir alle begeistert dabei
+#+END_lang-de
+#+BEGIN_lang-es
+  Tampoco podemos olvidar una legendaria fiesta de cumpleaños en verano, en la que el cumpleañero organizó sin más una media maratón.
+  Con un sol radiante, todos participamos encantados.
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/geburtstagslauf.jpeg]]
 
+#+BEGIN_lang-de
   Dann kam mein Boss auf mich zu und hat mich gebeten doch Urlaub zu nehmen - weil ich so fleißig bin dass wir keine Arbeit mehr haben!
   Naja vielleicht war es auch die Sommerflaute ... jedenfalls bin ich dann los gewandert
+#+END_lang-de
+#+BEGIN_lang-es
+  Entonces mi jefe vino a pedirme que me tomara vacaciones: ¡soy tan trabajador que ya no nos quedaba trabajo!
+  Bueno, quizá también fue la calma del verano... En fin, me fui a caminar.
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/wandern.jpeg]]
 
+#+BEGIN_lang-de
   Mit Zug u. per Pedes ging es über Umwege ...
+#+END_lang-de
+#+BEGIN_lang-es
+  En tren y a pie, dando algunos rodeos...
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/drinken.jpeg]]
 
+#+BEGIN_lang-de
   ... vorbei an Seen ...
+#+END_lang-de
+#+BEGIN_lang-es
+  ... pasando por lagos...
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/urlaub2.jpeg]]
 
+#+BEGIN_lang-de
   ... bis an die Küste.
+#+END_lang-de
+#+BEGIN_lang-es
+  ... hasta llegar a la costa.
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/urlaub.jpeg]]
 
+#+BEGIN_lang-de
   Ende Sommer, Anfang Herbst haben die Kinder dann ganz erwachsen ihre eigene Grillparty gemacht
+#+END_lang-de
+#+BEGIN_lang-es
+  A finales del verano y comienzos del otoño, los niños hicieron su propia parrillada, como verdaderos adultos.
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/grillen.jpeg]]
 
+#+BEGIN_lang-de
   In die Berge hat es mich natürlich auch verschlagen
+#+END_lang-de
+#+BEGIN_lang-es
+  Por supuesto, también acabé en las montañas.
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/wandern2.jpeg]]
 
+#+BEGIN_lang-de
   Und als ich dann den restliche Jahresurlaub in Portugal verbracht habe, habe ich jemanden ganz Besonders gefunden 💘
+#+END_lang-de
+#+BEGIN_lang-es
+  Y cuando pasé el resto de mis vacaciones en Portugal, encontré a alguien muy especial 💘
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/cat.jpeg]]
 
-* Nachwort
+* {{{t(Nachwort,Epílogo)}}}
+#+BEGIN_lang-de
   Ich glaube zwar, dass das die kürzeste Weihnachtsgeschichte seit Beginn meiner Chroniken ist. Aber ich hoffe ihr könnt anhand 
   der vielen tollen u. schönen Erlebnisse mitfühlen dass das wahrscheinlich eines
   der ereignissreichsten Jahre seit immer war.
+#+END_lang-de
+#+BEGIN_lang-es
+  Creo que este es el cuento navideño más corto desde que empezaron mis crónicas. Pero espero que, con
+  tantas experiencias bonitas, puedan sentir que probablemente ha sido uno
+  de los años más intensos de todos.
+#+END_lang-es
 
+#+BEGIN_lang-de
   Ich habe soviel Angst, Freude, Liebe, Stress, Frustration, u. Glück dieses Jahr erleben dürfen u. wie ihr alle die es als Bild 
   mithinein geschafft habt (u. natürlich alle anderen auch!!!) habt ja auch ein Wahnsinnsjahr hinter euch! Ich hoffe niemad ist
   zu sehr enttäuscht dass es dieses Jahr weniger zottige Geschichten u. mehr Fotoalbum geworden ist, aber ich hab meine Kopf gerade
   in den rosa Wolken u. in der Arbeit muss es ja auch noch alles fertig werden vor den Feiertagen. Hoffentlich waren auch alle
   unfreiwilligen Teilnehmer glücklich mit ihrer Abbildung! Schreibt mir doch gerne alle ob ihr euch wiedererkannt habt!
+#+END_lang-de
+#+BEGIN_lang-es
+  Este año he vivido muchísimo miedo, alegría, amor, estrés, frustración y felicidad, y todos ustedes, los que
+  lograron aparecer en una imagen (¡y por supuesto todos los demás también!), ¡también han tenido un año increíble! Espero que nadie
+  esté demasiado decepcionado porque este año hay menos historias disparatadas y más álbum de fotos, pero ahora mismo tengo la cabeza
+  en las nubes color de rosa, y en el trabajo también hay que terminar todo antes de las fiestas. ¡Ojalá todos
+  los participantes involuntarios estén contentos con su retrato! ¡Escríbanme y cuéntenme si se han reconocido!
+#+END_lang-es
 
+#+BEGIN_lang-de
   In diesem Sinne, bitte alle nochmal für das Gruppenfoto zusammen rücken...
+#+END_lang-de
+#+BEGIN_lang-es
+  Dicho esto, por favor, júntense todos una vez más para la foto de grupo...
+#+END_lang-es
   #+ATTR_LATEX: :width 0.5\textwidth :center t
   #+ATTR_HTML: :style width:50%;display:block;margin-left:auto;margin-right:auto;
   [[file:img/frohe_weihnachte.jpeg]]
   
   #+begin_center
+#+BEGIN_lang-de
   Frohe Weihnachten und einen guten Rutsch!
+#+END_lang-de
+#+BEGIN_lang-es
+  ¡Feliz Navidad y próspero Año Nuevo!
+#+END_lang-es
   #+end_center
   
   # #+BEGIN_EXPORT html
